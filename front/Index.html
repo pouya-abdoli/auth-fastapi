@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome - Modern Auth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- Left Side: Branding -->
+        <div class="brand-section">
+            <h1>Hello, Friend.</h1>
+            <p>Enter your personal details and start your journey with us.</p>
+        </div>
+
+        <!-- Right Side: Forms -->
+        <div class="form-section">
+            <!-- Login Form -->
+            <div id="login-form" class="form-wrapper">
+                <h2>Welcome Back</h2>
+                <p class="subtitle">Please enter your details to sign in.</p>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <input type="text" id="login-username" name="username" placeholder=" " required>
+                        <label for="login-username">Username</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="login-password" name="password" placeholder=" " required>
+                        <label for="login-password">Password</label>
+                    </div>
+                    <button type="submit" class="btn-primary">Sign In</button>
+                </form>
+                <p id="login-error" style="color: red; display: none; margin-top: 10px; text-align: center;"></p>
+                <div class="toggle-text">
+                    Don't have an account? <a onclick="toggleForms('signup')">Sign up</a>
+                </div>
+            </div>
+
+            <!-- Signup Form -->
+            <div id="signup-form" class="form-wrapper hidden">
+                <h2>Create Account</h2>
+                <p class="subtitle">Join us today! It takes less than a minute.</p>
+                <form id="signupForm">
+                    <div class="input-group">
+                        <input type="text" id="signup-username" name="username" placeholder=" " required>
+                        <label for="signup-username">Username</label>
+                    </div>
+                    <div class="input-group">
+                        <input type="password" id="signup-password" name="password" placeholder=" " required>
+                        <label for="signup-password">Password</label>
+                    </div>
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                </form>
+                <p id="signup-error" style="color: red; display: none; margin-top: 10px; text-align: center;"></p>
+                <p id="signup-success" style="color: green; display: none; margin-top: 10px; text-align: center;"></p>
+                <div class="toggle-text">
+                    Already have an account? <a onclick="toggleForms('login')">Sign in</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="javascript.js"></script>
+
+</body>
+
+</html>
